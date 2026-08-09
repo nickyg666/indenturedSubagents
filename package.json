@@ -1,0 +1,11 @@
+{
+  "name": "indenturedsubagents",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "main": "plugin.ts",
+  "description": "IndenturedSubagents opencode plugin: lets models that don't support subagents use them anyway via a delegate tool, serializing task/delegate calls for concurrency-limited free tiers.",
+  "dependencies": {
+    "@opencode-ai/plugin": "1.16.2"
+  }
+}
